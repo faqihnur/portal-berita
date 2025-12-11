@@ -1,0 +1,36 @@
+name: portal_berita
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Firebase Authentication
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  
+  # Firebase Firestore for database
+  cloud_firestore: ^5.0.0
+
+  # Untuk menyimpan data lokal (SharedPreferences masih digunakan untuk cache)
+  shared_preferences: ^2.2.3
+
+  # State management
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
